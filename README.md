@@ -4,7 +4,7 @@
 
 Official implementation of **SPAD** (**S**tatic **P**runing and **A**daptive **D**enoising), accepted at ICLR 2027.
 
-[**Xianghao Kong**](https://refkxh.github.io/)<sup>1</sup>, [Shengju Qian](https://thesouthfrog.com/)<sup>2</sup>, [Zhuoran Zhao](https://alicezrzhao.github.io/)<sup>1,3</sup>, [Songchun Zhang](https://franklinz233.github.io/)<sup>1</sup>, [Junchao Huang](https://junchao-cs.github.io/)<sup>4</sup>, [Songlin Yang](https://songlin1998.github.io/)<sup>1</sup>, [Xin Wang](https://scholar.google.com/citations?user=2Z1GJ50AAAAJ&inst=1381320739207392350)<sup>2</sup>, [Anyi Rao](https://anyirao.com/)<sup>1</sup>
+[Xianghao Kong](https://refkxh.github.io/)<sup>1</sup>, [Shengju Qian](https://thesouthfrog.com/)<sup>2</sup>, [Zhuoran Zhao](https://alicezrzhao.github.io/)<sup>1,3</sup>, [Songchun Zhang](https://franklinz233.github.io/)<sup>1</sup>, [Junchao Huang](https://junchao-cs.github.io/)<sup>4</sup>, [Songlin Yang](https://songlin1998.github.io/)<sup>1</sup>, [Xin Wang](https://scholar.google.com/citations?user=2Z1GJ50AAAAJ&inst=1381320739207392350)<sup>2</sup>, [Anyi Rao](https://anyirao.com/)<sup>1</sup>
 
 <sup>1</sup> HKUST &nbsp; <sup>2</sup> LightSpeed &nbsp; <sup>3</sup> HKUST (GZ) &nbsp; <sup>4</sup> CUHK-SZ
 
