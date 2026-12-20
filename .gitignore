@@ -1,0 +1,17 @@
+__pycache__
+*.egg-info
+*.pyc
+
+wan_models
+checkpoints
+output
+dataset
+prompts/vidprom_filtered_extended.txt
+logs
+wandb
+.vscode
+.codebuddy
+reports
+paper/
+output_figure/
+project_page/
